@@ -2,11 +2,12 @@
 
 ## In Progress
 
+- [x] Planning & Design - Define scope, requirements, architecture
+
 ## Completed
 
 ## Backlog
 
-- [ ] Planning & Design - Define scope, requirements, architecture
 - [ ] Project Setup - Initialize structure, tooling, build system
 - [ ] Core Development - Implement main functionality
 - [ ] Testing & Quality - Unit tests, integration tests, validation
